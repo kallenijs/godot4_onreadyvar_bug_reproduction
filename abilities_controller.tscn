@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bnhi2hvfnldky"]
+
+[ext_resource type="Script" uid="uid://djk4h56myhaca" path="res://abilities_controller.gd" id="1_uvt2u"]
+
+[node name="AbilitiesController" type="Node2D"]
+script = ExtResource("1_uvt2u")

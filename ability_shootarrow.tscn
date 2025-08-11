@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://cvs74jfuddayj"]
+
+[ext_resource type="Script" uid="uid://bpw81o8iepqqt" path="res://ability_base.gd" id="1_qsy60"]
+[ext_resource type="PackedScene" uid="uid://2uskhf4irpba" path="res://ability_effect_arrow.tscn" id="2_yc2kn"]
+
+[node name="AbilityShootarrow" type="Node2D" node_paths=PackedStringArray("ability_effect")]
+script = ExtResource("1_qsy60")
+ability_effect = NodePath("AbilityEffectArrow")
+metadata/_custom_type_script = "uid://bpw81o8iepqqt"
+
+[node name="AbilityEffectArrow" parent="." instance=ExtResource("2_yc2kn")]

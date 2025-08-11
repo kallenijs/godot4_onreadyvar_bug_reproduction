@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://clk736w4qvxwr"]
+
+[ext_resource type="Script" uid="uid://djk4h56myhaca" path="res://abilities_controller.gd" id="1_2bdot"]
+[ext_resource type="PackedScene" uid="uid://cvs74jfuddayj" path="res://ability_shootarrow.tscn" id="2_tjf1n"]
+
+[node name="AbilitiesControllerArcher" type="Node2D" node_paths=PackedStringArray("ability")]
+script = ExtResource("1_2bdot")
+ability = NodePath("AbilityShootarrow")
+metadata/_custom_type_script = "uid://djk4h56myhaca"
+
+[node name="AbilityShootarrow" parent="." instance=ExtResource("2_tjf1n")]
